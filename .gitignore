@@ -1,0 +1,19 @@
+# JavaScript
+node_modules/
+dist/
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+backend/career_support.db
+backend/.env
+venv/
+.venv/
+
+# IDE / System
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

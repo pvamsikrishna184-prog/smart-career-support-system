@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #F47C6A;
+  --color-secondary: #A0E8AF;
+  --color-background: #FFF5F2;
+  --color-card: #FFFFFF;
+  --color-text: #2D3748;
+  --color-muted: #718096;
+
+  --font-sans: 'Inter', sans-serif;
+
+  --radius-2xl: 1.5rem;
+
+  --shadow-soft: 0 4px 20px rgba(0, 0, 0, 0.05);
+  --shadow-lift: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+body {
+  background-color: var(--color-background);
+  font-family: var(--font-sans);
+  color: var(--color-text);
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary text-white px-6 py-3 rounded-2xl hover:opacity-90 transition-all duration-300 shadow-soft hover:shadow-lift transform hover:-translate-y-1 font-semibold outline-none;
+  }
+
+  .card-base {
+    @apply bg-white rounded-2xl p-6 shadow-soft hover:shadow-lift transition-all duration-300;
+  }
+}
